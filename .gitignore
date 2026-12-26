@@ -1,0 +1,5 @@
+node_modules
+.env
+.env.prod
+packages/db/generated
+packages/db/skills-lock.json
